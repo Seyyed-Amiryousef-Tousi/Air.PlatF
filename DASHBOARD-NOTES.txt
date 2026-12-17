@@ -1,0 +1,15 @@
+Air Plat Dashboard - Phase 3 starter
+
+MainActivity.java now renders a native Java dashboard with:
+- Header and Persian date
+- Live SQLite counts for tasks, notes, and calendar events
+- Quick action tiles (currently navigation placeholders)
+- AIR Intelligence promotional card (no AI/network connection yet)
+- Planner empty state
+- Bottom navigation placeholders
+
+Important:
+- This is a dashboard UI implementation, not a complete app.
+- Quick actions, bottom navigation, task CRUD, and AI chat are not implemented yet.
+- The project intentionally has no INTERNET permission and no remote API calls.
+- Build it in Android Studio and verify compilation before installing.

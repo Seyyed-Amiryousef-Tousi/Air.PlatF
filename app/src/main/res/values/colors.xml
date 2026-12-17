@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="airplat_primary">#2F6F4F</color>
+    <color name="airplat_primary_variant">#1F4F36</color>
+    <color name="airplat_secondary">#4A7A6D</color>
+    <color name="airplat_background_light">#FAFAF8</color>
+    <color name="airplat_surface_light">#FFFFFF</color>
+    <color name="airplat_on_surface_light">#1A1C19</color>
+    <color name="airplat_background_dark">#121412</color>
+    <color name="airplat_surface_dark">#1E201E</color>
+    <color name="airplat_on_surface_dark">#E3E3E0</color>
+</resources>
