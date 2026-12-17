@@ -42,7 +42,30 @@ public class MainActivity extends AppCompatActivity {
     private void home(){
         LinearLayout top=row(); TextView brand=txt("AIR PLAT",23,NAVY,true); top.addView(brand,new LinearLayout.LayoutParams(0,-2,1)); top.addView(pill("AP",BLUE,Color.WHITE),new LinearLayout.LayoutParams(dp(42),dp(42))); content.addView(top);
         addSpace(22); content.addView(txt("سلام، خوش آمدی 👋",23,TEXT,true)); content.addView(txt(new SimpleDateFormat("EEEE، d MMMM yyyy",new Locale("fa")).format(new Date()),13,MUTED,false));
-        section("نمای کلی امروز","اطلاعات واقعی ذخیره‌شده در دستگاه"); LinearLayout stats=row(); stats.addView(stat("وظایف",count("tasks"),"ثبت‌شده",Color.rgb(231,239,255)),weight()); stats.addView(gap(8)); stats.addView(stat("یادداشت‌ها",count("notes"),"ذخیره‌شده",Color.rgb(240,235,255)),weight()); stats.addView(gap(8)); stats.addView(stat("رویدادها",count("calendar_events"),"تقویم",Color.rgb(229,246,239)),weight()); content.addView(stats);
+        section("نمای کلی امروز","اطلاعات واقعی ذخیره‌شده در دستگاه");
+
+LinearLayout stats = row();
+
+stats.addView(
+    stat("وظایف", String.valueOf(count("tasks")),
+    "ثبت‌شده", Color.rgb(231,239,255)), weight()
+);
+
+stats.addView(gap(8));
+
+stats.addView(
+    stat("یادداشت‌ها", String.valueOf(count("notes")),
+    "ذخیره‌شده", Color.rgb(240,235,255)), weight()
+);
+
+stats.addView(gap(8));
+
+stats.addView(
+    stat("رویدادها", String.valueOf(count("calendar_events")),
+    "تقویم", Color.rgb(229,246,239)), weight()
+);
+
+content.addView(stats);
         section("دسترسی سریع","بخش موردنظرت را باز کن"); LinearLayout quick=row(); quick.addView(action("✓","وظایف",()->show("وظایف")),weight()); quick.addView(gap(8)); quick.addView(action("✎","یادداشت",()->show("یادداشت‌ها")),weight()); quick.addView(gap(8)); quick.addView(action("▦","تقویم",()->show("تقویم")),weight()); quick.addView(gap(8)); quick.addView(action("＋","مالی",()->show("مالی")),weight()); content.addView(quick);
         section("فضای هوشمند AIR","آماده توسعه برای اتصال امن به دستیار هوشمند"); LinearLayout ai=card(NAVY); ai.addView(txt("AIR INTELLIGENCE",11,Color.rgb(174,198,239),true)); addTo(ai,txt("فضای هوشمند ایر",20,Color.WHITE,true),0,8,0,0); addTo(ai,txt("در این نسخه اطلاعات و فعالیت‌ها به‌صورت محلی روی گوشی نگهداری می‌شوند. اتصال هوش مصنوعی هنوز فعال نیست.",12,Color.rgb(225,233,246),false),0,6,0,0); content.addView(ai);
         section("برنامه‌های اخیر","آخرین کارهای ثبت‌شده"); addRecentTasks();
